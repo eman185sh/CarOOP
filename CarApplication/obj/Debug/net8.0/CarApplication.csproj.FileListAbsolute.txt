@@ -1,0 +1,15 @@
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\bin\Debug\net8.0\CarApplication.exe
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\bin\Debug\net8.0\CarApplication.deps.json
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\bin\Debug\net8.0\CarApplication.runtimeconfig.json
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\bin\Debug\net8.0\CarApplication.dll
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\bin\Debug\net8.0\CarApplication.pdb
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\obj\Debug\net8.0\CarApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\obj\Debug\net8.0\CarApplication.AssemblyInfoInputs.cache
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\obj\Debug\net8.0\CarApplication.AssemblyInfo.cs
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\obj\Debug\net8.0\CarApplication.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\obj\Debug\net8.0\CarApplication.sourcelink.json
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\obj\Debug\net8.0\CarApplication.dll
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\obj\Debug\net8.0\refint\CarApplication.dll
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\obj\Debug\net8.0\CarApplication.pdb
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\obj\Debug\net8.0\CarApplication.genruntimeconfig.cache
+C:\Users\user\OneDrive\Desktop\c#2\CarApplication\obj\Debug\net8.0\ref\CarApplication.dll
